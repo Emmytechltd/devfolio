@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+  command = ""
+
+# Redirect POST requests to the root so Netlify's Forms handling can process AJAX submissions
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
+  conditions = { Role = [] }
+  force = true
